@@ -1,2 +1,0 @@
-Welcome to the https-adventurturizim.com wiki!
-Pamukkale turu, Bozcaada turu, Bursa turu, Sapanca turu, [Kapadokya günübirlik turlar istanbul çıkışlı tur fiyatları](https://adventurturizim.com) istanbul çıkışlı turlar günübirlik ve konaklamalı yurtiçi turlar düzenliyoruz. İstanbul'dan harika bir günlük tur arıyorsanız, Adventur'ndan başka bir yere bakmayın. İstanbul çıkışlı eğlenceli, eğitici ve uygun fiyatlı turlar sunuyoruz. Turlarımız sizi Kapadokya'ya ve tüm harikalarına götürüyor!
